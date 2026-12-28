@@ -17,6 +17,16 @@ title: ANPD
 
 Itens de certo ou errado: cada acerto vale 1 ponto e cada erro desconta 1 ponto.
 
+## Análise e plano
+
+- [[CEBRASPE/ANPD/00 - Indice da Analise|00 - Índice da Análise]]
+- [[CEBRASPE/ANPD/01 - Mapa Consolidado e Ranking|01 - Mapa Consolidado e Ranking]]
+- [[CEBRASPE/ANPD/02 - Metodologia Corpus e Fontes|02 - Metodologia, Corpus e Fontes]]
+- [[CEBRASPE/ANPD/03 - Matriz Completa do Edital|03 - Matriz Completa do Edital]]
+- [[CEBRASPE/ANPD/04 - Itens Classificados|04 - Itens Classificados]]
+- [[CEBRASPE/ANPD/05 - Plano de Estudos e Eficiencia|05 - Plano de Estudos e Eficiência]]
+- [[CEBRASPE/ANPD/06 - Discursiva|06 - Discursiva]]
+
 ## Conhecimentos básicos
 
 - [[CEBRASPE/ANPD/1 - Língua Portuguesa/index|1 - Língua Portuguesa]]
